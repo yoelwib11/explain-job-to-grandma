@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "Grandma, I help people turn their stories into real books, "
-    "then politely beg the whole internet to buy one."
+    "Grandma, I'm a technician, so every day I pray that somebody's "
+    "electronics break down. Preferably expensive ones."
 )
 
 
